@@ -1,7 +1,7 @@
 # Hack & Seek – Wiki
 
 **Hack & Seek** ist eine Attack-Defense-CTF-Plattform: Jedes Team bekommt
-einen identischen, absichtlich verwundbaren Container, sichert ihn ab und
+einen eigenen, absichtlich verwundbaren Container, sichert ihn ab und
 greift die Container der anderen Teams an, um deren Flags zu erbeuten. Jedes
 Spiel läuft in einem eigenen, über WireGuard isolierten Netzwerk.
 

@@ -33,8 +33,9 @@ In ein Spiel kann man nur Freunde einteilen. Deshalb zuerst:
 1. **+ Create Game** öffnen und einen **Game Name** vergeben.
 2. Mit **+ Add Team** mindestens zwei Teams anlegen. Für jedes Team:
    - einen **Team Name**,
-   - eine **Challenge**, also das Image, das jedes Team als Container bekommt.
-     Für ein faires Spiel bekommen alle Teams dieselbe Challenge,
+   - eine **Challenge**, also das Image, aus dem der Container des Teams
+     gestartet wird. Die Teams können dieselbe oder verschiedene Challenges
+     bekommen,
    - die **Players** aus der eigenen Freundesliste (man kann sich auch selbst
      einteilen).
 3. **Create Game**. Das Spiel steht jetzt als **Pending** im Dashboard.

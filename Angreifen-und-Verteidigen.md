@@ -51,9 +51,10 @@ z. B. mit `curl http://localhost/`.
 ## Angreifen
 
 1. **Ziele finden:** Im **Leaderboard** stehen die IP-Adressen der anderen
-   Teams. Jeder Container hat denselben Dienst wie der eigene.
-2. **Den eigenen Container verstehen:** Was man beim Verteidigen findet, sind
-   die Schwachstellen der anderen, solange sie nicht gepatcht sind.
+   Teams, in der Spalte **Challenge** steht, welcher Dienst dort läuft.
+2. **Den eigenen Container verstehen:** Hat ein Gegner dieselbe Challenge,
+   sind die Schwachstellen, die man beim Verteidigen findet, auch seine,
+   solange er sie nicht gepatcht hat.
 3. **Webdienst untersuchen:** im Browser über das VPN `http://<IP>/` öffnen.
 4. **Flag finden:** Sie hat das Format `HAS{...}` und liegt irgendwo im
    Dateisystem des Ziels.
