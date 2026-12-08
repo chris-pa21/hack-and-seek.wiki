@@ -60,6 +60,6 @@ when data was last exchanged with the server (`latest handshake`).
 | Problem | Fix |
 |---|---|
 | no `latest handshake` | server unreachable: are you on the right network (e.g. the school network)? Is a firewall blocking the UDP port? |
-| handshake works, but containers don't answer | you are not in this game, or the game is over. After a VPN server restart wait up to 15 seconds. |
+| handshake works, but containers don't answer | you are not in this game, or the game is over. After a VPN server restart wait about 20–30 seconds. |
 | tunnel used to work, now nothing | the server got new keys. Download the config again and re-import it. |
 | download fails | the VPN server is not running; try again later. |
