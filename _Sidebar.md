@@ -1,21 +1,21 @@
-**[Start](Home)**
+**[Home](Home)**
 
-**Für Spieler**
-- [Erste Schritte](Erste-Schritte)
-- [VPN einrichten](VPN-einrichten)
-- [Angreifen und Verteidigen](Angreifen-und-Verteidigen)
+**For players**
+- [Getting Started](Getting-Started)
+- [VPN Setup](VPN-Setup)
+- [Attack and Defense](Attack-and-Defense)
 - [FAQ](FAQ)
 
-**Technische Doku**
-- [Architektur](https://github.com/chris-pa21/hack-and-seek/blob/main/docs/architektur.md)
-- [Spielablauf](https://github.com/chris-pa21/hack-and-seek/blob/main/docs/spielablauf.md)
-- [VPN und Isolation](https://github.com/chris-pa21/hack-and-seek/blob/main/docs/vpn-und-isolation.md)
-- [Entwicklung](https://github.com/chris-pa21/hack-and-seek/blob/main/docs/entwicklung.md)
+**Technical docs**
+- [Architecture](https://github.com/chris-pa21/hack-and-seek/blob/main/docs/architecture.md)
+- [Game lifecycle](https://github.com/chris-pa21/hack-and-seek/blob/main/docs/game-lifecycle.md)
+- [VPN and isolation](https://github.com/chris-pa21/hack-and-seek/blob/main/docs/vpn-and-isolation.md)
+- [Development](https://github.com/chris-pa21/hack-and-seek/blob/main/docs/development.md)
 - [Challenges](https://github.com/chris-pa21/hack-and-seek/blob/main/docs/challenges.md)
-- [Eigene Challenge erstellen](https://github.com/chris-pa21/hack-and-seek/blob/main/docs/eigene-challenge-erstellen.md)
-- [Bekannte Einschränkungen](https://github.com/chris-pa21/hack-and-seek/blob/main/docs/bekannte-einschraenkungen.md)
+- [Creating challenges](https://github.com/chris-pa21/hack-and-seek/blob/main/docs/creating-challenges.md)
+- [Known limitations](https://github.com/chris-pa21/hack-and-seek/blob/main/docs/known-limitations.md)
 
-**Projekt**
+**Project**
 - [Repository](https://github.com/chris-pa21/hack-and-seek)
 - [README](https://github.com/chris-pa21/hack-and-seek/blob/main/README.md)
-- [Lizenz (MIT)](https://github.com/chris-pa21/hack-and-seek/blob/main/LICENSE)
+- [License (MIT)](https://github.com/chris-pa21/hack-and-seek/blob/main/LICENSE)

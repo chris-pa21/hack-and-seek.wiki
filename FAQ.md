@@ -1,39 +1,39 @@
 # FAQ
 
-### Wer darf ein Spiel starten oder stoppen?
-Nur wer es erstellt hat. Verlässt der Ersteller ein beendetes Spiel, übernimmt
-ein anderer Spieler die Rolle.
+### Who can start or stop a game?
+Only its creator. If the creator leaves a finished game, another player takes
+over the role.
 
-### Warum kann ich jemanden nicht in mein Team einteilen?
-In Teams kann man nur Freunde einteilen. Erst eine Freundschaftsanfrage
-schicken und annehmen lassen, siehe [Erste Schritte](Erste-Schritte#3-freunde-hinzufügen).
+### Why can't I put someone into my team?
+You can only put friends into teams. Send a friend request first and have it
+accepted, see [Getting Started](Getting-Started#3-add-friends).
 
-### Wie bekomme ich Punkte?
-Für jede erbeutete fremde Flag bekommt jedes Mitglied des Teams die Punkte der
-Challenge. Bei einer Disqualifikation verliert jedes Mitglied 50 Punkte. Die
-Punkte zählen über alle Spiele und erscheinen im **Ranking**.
+### How do I get points?
+For every captured opponent flag, every member of the team gets the
+challenge's points. A disqualification costs every member 50 points. Points
+count across all games and appear in the **Ranking**.
 
-### Warum wurden wir disqualifiziert?
-Eine der Prüfungen alle 30 Sekunden ist fehlgeschlagen: Die Flag war
-verändert oder weg, der Webdienst hat nicht geantwortet, oder der Healthcheck
-der Challenge ist fehlgeschlagen. Häufige Ursache ist ein Patch, der den Dienst
-mit kaputt macht. Siehe [Angreifen und Verteidigen](Angreifen-und-Verteidigen#spielregeln).
+### Why were we disqualified?
+One of the checks every 30 seconds failed: the flag was changed or gone, the
+web service didn't answer, or the challenge's healthcheck failed. A common
+cause is a patch that breaks the service too. See
+[Attack and Defense](Attack-and-Defense#rules).
 
-### Was passiert, wenn mein Team besiegt ist?
-Der Container wird entfernt, und das Team kann keine Flags mehr abgeben. Das
-Spiel läuft für die anderen weiter.
+### What happens when my team is defeated?
+Its container is removed and the team can no longer submit flags. The game
+continues for the others.
 
-### Ich bin plötzlich ausgeloggt.
-Das Backend wurde neu gestartet; dabei gehen alle Anmeldungen verloren. Einfach
-neu einloggen, laufende Spiele sind nicht betroffen.
+### I was suddenly logged out.
+The backend was restarted, which ends all logins. Just log in again; running
+games are not affected.
 
-### Mein VPN geht nicht mehr.
-Siehe [VPN einrichten → Probleme](VPN-einrichten#probleme). Meist hilft es,
-kurz zu warten oder die Config neu herunterzuladen.
+### My VPN stopped working.
+See [VPN Setup → Problems](VPN-Setup#problems). Usually it helps to wait a
+moment or download the config again.
 
-### Brauche ich für jedes Spiel eine neue VPN-Config?
-Nein. Die Config gilt für alle Spiele; freigeschaltet wird man automatisch für
-das Spiel, in dem man gerade ist.
+### Do I need a new VPN config for every game?
+No. The config works for every game; you are granted access automatically to
+the game you are in.
 
-### Wie lange bleibe ich eingeloggt?
-Bis zu 7 Tage, solange das Backend nicht neu gestartet wird.
+### How long do I stay logged in?
+Up to 7 days, as long as the backend is not restarted.
