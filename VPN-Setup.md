@@ -63,3 +63,4 @@ when data was last exchanged with the server (`latest handshake`).
 | handshake works, but containers don't answer | you are not in this game, or the game is over. After a VPN server restart wait about 20–30 seconds. |
 | tunnel used to work, now nothing | the server got new keys. Download the config again and re-import it. |
 | download fails | the VPN server is not running; try again later. |
+| ping and web pages work, but SSH hangs or says "Connection closed" | the tunnel packets are too large for your connection (common with DSL and mobile). Download the config again (it contains `MTU = 1280`) and re-import it, or add `MTU = 1280` under `[Interface]` yourself. |
